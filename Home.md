@@ -2,6 +2,7 @@
 
 <br>
 
+![欢迎使用amWiki！](https://ss1.bdstatic.com/70cFuXSh_Q1YnxGkpoWK1HF6hhy/it/u=935103214,3355892269&fm=26&gp=0.jpg "欢迎使用amWiki！")
 
 ### Welcome to the autotest-refactor Wiki  
 
