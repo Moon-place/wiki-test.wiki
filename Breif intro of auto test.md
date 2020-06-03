@@ -2,7 +2,7 @@ Suppose that we have a potential (can be DFT, DP, MEAM ...), `autotest` helps us
 
 A property is tested in three stages: `initialize`, `run` and `analysis`. `initialize` prepare all computational tasks that are needed to calculate the property. For example to calculate EOS, `autotest` prepare a series of tasks, each of which has a scaled configuration with certain volume, and all necessary input files necessary for starting a VAPS or LAMMPS relaxation. `run` sends all the computational tasks to remote computational resources defined in a machine configuration file like `machine.json`, and automatically collect the results when remote calculations finish. `analysis` calculate the desired property from the collected results.
 
-### ==Relaxation==
+### Relaxation
 
 The relaxation of a structure should be carried out before calculating all other properties:
 ```bash
@@ -30,7 +30,7 @@ ls mp-*
 mp-1/relaxation  mp-2/relaxation  mp-3/relaxation
 ```
 
-### ==Other properties==
+### Other properties
 
 Other properties can be computed in parallel:
 ```bash
@@ -67,7 +67,7 @@ ls mp-*/ | grep eos
 mp-1/eos_00  mp-2/eos_00  mp-3/eos_00
 ```
 
-### ==Refine the calculation of a property==
+### Refine the calculation of a property
 
 Some times we want to refine the calculation of a property from previous results. For example, when higher convergence criteria `EDIFF` and `EDIFFG` are necessary, and the new VASP calculation is desired to start from the previous output configration, rather than starting from scratch.
 ```bash
@@ -95,7 +95,7 @@ with `refine.json`
 }
 ```
 
-### ==Configuration filter==
+### Configuration filter
 
 Some times the configurations automatically generated are problematic. For example, the distance between the interstitial atom and the lattic is too small, then these configurations should be filtered out. One can set filters of configurations by
 ```json
