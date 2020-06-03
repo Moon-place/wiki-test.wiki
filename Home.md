@@ -2,9 +2,9 @@
 
 <br>
 
-![欢迎使用amWiki！](/Moon-place/wiki-test/wiki/images/amWiki-logo.png "欢迎使用amWiki！")  
+![welcome to use the autotest wiki！](amWiki/images/logo.png "欢迎使用amWiki！")
 
-### 欢迎使用 amWiki 轻文库!
-—— **amWiki 致力于让大家可以更简单、更便捷的建设个人和团队文库！**  
+### welcome to use the autotest wiki！
+—— **`autotest` helps us automatically calculate M porperties on N configurations. The folder where the `autotest` runs is called the `autotest`'s working directory**  
 
-[ [amWiki 官网文档中心](https://amwiki.org/doc/) ]
+[ [useful link: deepmodeling modelling](https://github.com/deepmodeling) ]
