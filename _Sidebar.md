@@ -19,5 +19,3 @@
 - [超长文档页内目录示例](/Moon-place/wiki-test/wiki/超长文档页内目录示例 "超长文档页内目录示例")
 
 
-﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
-**This wiki is created by [[amWiki](https://amwiki.org)]**
