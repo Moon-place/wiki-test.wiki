@@ -7,4 +7,4 @@
 ### welcome to use the autotest wiki！
 —— **`autotest` helps us automatically calculate M porperties on N configurations. The folder where the `autotest` runs is called the `autotest`'s working directory**  
 
-useful link: [deepmodeling modelling](https://github.com/deepmodeling) ]
+useful link: [[deepmodeling modelling](https://github.com/deepmodeling) ]
