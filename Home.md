@@ -2,7 +2,7 @@
 
 <br>
 
-![欢迎使用amWiki！](/Moon-place/wiki-test/wiki/images/amWiki-logo.png "欢迎使用amWiki！")  
+![alt文本](https://amwiki.xf09.net/docs/assets/logo.png "Title")  
 
 ### 欢迎使用 amWiki 轻文库!
 —— **amWiki 致力于让大家可以更简单、更便捷的建设个人和团队文库！**  

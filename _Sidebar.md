@@ -1,9 +1,7 @@
 
-## WIKI 导航
+## [首页](/Moon-place/wiki-test/wiki)
 
-##### [首页](/Moon-place/wiki-test/wiki)
-
-##### 学习amWiki
+## Introduction
 - [amWiki轻文库简介](/Moon-place/wiki-test/wiki/amWiki轻文库简介 "amWiki轻文库简介")
 - [amWiki功能导图](/Moon-place/wiki-test/wiki/amWiki功能导图 "amWiki功能导图")
 - [如何开始一个新amWiki轻文库](/Moon-place/wiki-test/wiki/如何开始一个新amWiki轻文库 "如何开始一个新amWiki轻文库")
@@ -16,7 +14,7 @@
 - [使用测试模块测试接口](/Moon-place/wiki-test/wiki/使用测试模块测试接口 "使用测试模块测试接口")
 - [amWiki转接到任意域名进行接口测试](/Moon-place/wiki-test/wiki/amWiki转接到任意域名进行接口测试 "amWiki转接到任意域名进行接口测试")
 
-##### 文档示范
+## examples
 - [通用API接口文档示例](/Moon-place/wiki-test/wiki/通用API接口文档示例 "通用API接口文档示例")
 - [超长文档页内目录示例](/Moon-place/wiki-test/wiki/超长文档页内目录示例 "超长文档页内目录示例")
 
