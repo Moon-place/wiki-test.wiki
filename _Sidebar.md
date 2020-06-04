@@ -1,5 +1,5 @@
 
-## [首页](/Moon-place/wiki-test/wiki)
+## [Home](/Moon-place/wiki-test/wiki)
 
 ## Introduction
 - [Breif intro of auto test](/Moon-place/wiki-test/wiki/Breif%20intro%20of%20auto%20test "Breif intro of auto test")
