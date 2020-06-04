@@ -1,5 +1,5 @@
 # 如何开始一个新 amWiki 轻文库
-
+### [ [Related link](http://amwiki.org/doc/?file=020-教程学习篇/003-如何开始一个新文库) ]
 ## 开始一个新文库的步骤
 
 1. ##### 下载 Github 出品的开源文本编辑器 [Atom](https://atom.io/ "打开Atom官网")，并安装  

@@ -1,4 +1,5 @@
 # 如何编辑 amWiki 轻文库
+### [ [Related link](http://amwiki.org/doc/?file=020-教程学习篇/004-如何编辑文库) ]
 
 文库创建后，您就可以编辑自己的文库了
 
